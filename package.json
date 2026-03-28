@@ -1,0 +1,11 @@
+{
+  "name": "expo-disable-pods-indexing",
+  "version": "1.0.0",
+  "description": "Expo config plugin that disables Xcode index-store for CocoaPods targets, saving ~8GB of DerivedData",
+  "main": "index.js",
+  "keywords": ["expo", "config-plugin", "xcode", "pods", "performance"],
+  "license": "MIT",
+  "peerDependencies": {
+    "expo": ">=50.0.0"
+  }
+}
